@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "n8n-mcp": {
+      "command": "n8n-mcp",
+      "args": [],
+      "env": {
+        "MCP_MODE": "stdio",
+        "LOG_LEVEL": "error",
+        "DISABLE_CONSOLE_OUTPUT": "true",
+        "N8N_API_URL": "http://localhost:5678",
+        "N8N_API_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkOTFlMjEyMy0yMzE5LTQ4MmEtOWQxYy1lOWZhNjRmYWVlODQiLCJpc3MiOiJuOG4iLCJhdWQiOiJwdWJsaWMtYXBpIiwianRpIjoiN2IwNzAzOWItMTQ4OS00MjJlLTk0Y2ItOTQ1OTk0ZTgzYzczIiwiaWF0IjoxNzczNzU4MTA4LCJleHAiOjE3NzYzNDgwMDB9.f6Wwx185durkM1KqV36uYgXWvc5mzz488BpHInbg8ak"
+      }
+    }
+  }
+}
